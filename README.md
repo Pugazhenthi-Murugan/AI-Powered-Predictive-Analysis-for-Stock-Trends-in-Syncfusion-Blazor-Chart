@@ -1,16 +1,10 @@
-# AI-Powered Predictive Analysis for Stock Trends
+# AI-Powered Predictive Analysis for Stock Trends in Blazor Chart
 
-A cutting-edge Blazor application that harnesses the power of generative AI to predict stock market trends. This project integrates Azure OpenAI with interactive charting to deliver real-time predictions and historical analysis in a single, intuitive interface.
+A cutting-edge Blazor application that harnesses the power of generative AI to predict stock market trends. This project seamlessly integrates Azure OpenAI with Blazor's interactive [candlestick chart](https://www.syncfusion.com/blazor-components/blazor-charts) component to deliver real-time AI-generated predictions and comprehensive historical analysis in a single, intuitive interface.
 
 ## Overview
 
-Stock market analysis requires both historical context and forward-looking insights. This application combines the best of both worlds by visualizing historical OHLC (Open, High, Low, Close) data while leveraging Azure OpenAI to generate realistic 45-day predictions based on recent market patterns.
-
-Built with Blazor and powered by Azure's AI capabilities, the application provides:
-- **Interactive visualization** of historical stock data with candlestick charts
-- **AI-powered predictions** that analyze the last 10 trading days to forecast future trends
-- **Flexible time-range selection** to examine data over 1, 3, or 6-month periods
-- **Real-time streaming** of predicted data points to the chart as they're generated
+Stock market analysis requires both historical context and forward-looking insights. This application combines the best of both worlds by visualizing historical OHLC (Open, High, Low, Close) data using Blazor's powerful candlestick chart, while leveraging Azure OpenAI to generate realistic 45-day predictions based on recent market patterns. The interactive chart allows seamless navigation through 1, 3, and 6-month periods with zoom and pan capabilities, while AI-driven predictions stream in real-time to provide forward-looking market insights.
 
 ## Features
 
@@ -53,16 +47,9 @@ dotnet restore
 dotnet run
 ```
 
-## Key Technologies
-
-- **[Blazor](https://dotnet.microsoft.com/en-us/apps/aspnet/web-apps/blazor)**: Interactive web UI with C#
-- **[.NET 9](https://dotnet.microsoft.com/en-us/download/dotnet/9.0)**: Modern, high-performance runtime
-- **[Azure OpenAI Service](https://azure.microsoft.com/en-us/products/ai-services/openai-service/)**: Generative AI for predictions
-- **[Charting Component](https://www.syncfusion.com/blazor-components/blazor-charts)**: Professional data visualization
-
 ## References
 
-- **Azure AI Services**: https://azure.microsoft.com/en-us/products/ai-services/
-- **Blazor Web App Template**: https://github.com/dotnet/blazor-samples
-- **Stock Market Data**: https://finance.yahoo.com/
+- Documentation: https://blazor.syncfusion.com/documentation/chart/chart-types/candle
+- Demo: https://blazor.syncfusion.com/demos/chart/candle-stick
+- Azure AI Services: https://azure.microsoft.com/en-us/products/ai-services/
 
